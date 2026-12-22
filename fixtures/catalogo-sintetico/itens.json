@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fixture-item-001",
+    "codigo": "SINT-001",
+    "descricao": "Classificação fictícia para teste de ingestão",
+    "jurisdicao": "ZZ",
+    "vigencia": "desconhecida",
+    "synthetic": true
+  }
+]

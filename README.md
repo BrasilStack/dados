@@ -14,3 +14,19 @@
 Dados de referência e classificações versionados.
 
 Projeto em planejamento; não utilizar como fonte oficial ou em produção.
+
+## Catálogo versionado
+
+O formato de manifesto registra versão, jurisdição, origem, snapshot, licenças, estado de verificação, caminho, tamanho e SHA-256 do artefato. O validador opera offline:
+
+```sh
+python3 -m pip install -r requirements-dev.txt
+python3 scripts/validar_catalogo.py fixtures/catalogo-sintetico/manifesto.json
+python3 -m unittest discover -s tests -v
+```
+
+A fixture incluída é integralmente sintética. O validador comprova schema, hash, tamanho e confinamento do caminho; não valida conteúdo, vigência, licença ou autenticidade da fonte.
+
+## Fontes candidatas
+
+`ctresb/leis` e `wrpbr/legislacao-federal-brasileira` estão documentadas em `docs/fontes-candidatas.md`, mas nenhum dado desses acervos foi importado. A ingestão depende de revisão de proveniência, condições de licença e cobertura por registro.

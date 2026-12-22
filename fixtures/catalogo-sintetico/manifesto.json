@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "catalogId": "catalogo-sintetico-demo",
+  "catalogVersion": "0.1.0",
+  "createdAt": "2026-12-22T12:00:00Z",
+  "jurisdiction": {"country": "ZZ", "level": "unknown", "subdivision": null},
+  "source": {
+    "id": "fixture-ficticia-local",
+    "url": "https://example.invalid/catalogo",
+    "snapshot": "fixture-2026-12-22",
+    "capturedAt": "2026-12-22",
+    "datasetLicense": "nao-aplicavel-fixture-sintetica",
+    "attribution": null,
+    "licenseEvidenceUrl": null,
+    "licenseStatus": "unknown",
+    "recordLicenseField": null,
+    "verificationStatus": "unverified"
+  },
+  "artifact": {
+    "path": "itens.json",
+    "mediaType": "application/json",
+    "sha256": "c812e562e913219dda9fe3cb417c1aaaa7cc3d6f7e3f3677e9da87863a452471",
+    "sizeBytes": 216
+  },
+  "synthetic": true,
+  "verificationStatus": "unverified",
+  "notes": "Conteudo ficticio; nao representa classificacao, norma, jurisdição ou dado oficial."
+}
